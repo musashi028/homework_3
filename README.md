@@ -1,0 +1,2 @@
+学习如何使用GPTQ和AWQ量化模型、 QLoRA 微调模型
+P0029326 詹围超 BSFI2_BUDSC_SW_PA
